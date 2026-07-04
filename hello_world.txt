@@ -2,7 +2,7 @@
 cd -> change directory -> sirve para entrar o cambiar de directorio
 mkdir -> make directory -> crear un folder
  
-nuevos comandos
+nuevos comandos (antes de hacer los comandos debemos guardarlo)
 git add 
 git status
 git commit
