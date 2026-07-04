@@ -1,0 +1,11 @@
+1s -> list -> listar archivos / carpetas en el directorio actual
+cd -> change directory -> sirve para entrar o cambiar de directorio
+mkdir -> make directory -> crear un folder
+ 
+nuevos comandos
+git add 
+git status
+git commit
+git log
+git check out
+
