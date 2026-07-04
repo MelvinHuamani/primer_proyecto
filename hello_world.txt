@@ -1,6 +1,7 @@
 1s -> list -> listar archivos / carpetas en el directorio actual
 cd -> change directory -> sirve para entrar o cambiar de directorio
 mkdir -> make directory -> crear un folder
+pwd
  
 nuevos comandos (antes de hacer los comandos debemos guardarlo)
 git status reconoce el cambio
@@ -8,4 +9,5 @@ git add añade a la zona de standing
 git commit se guarda la nueva version
 git log revisamos el historial
 git checkout volver a una version anterior
+git diff para conocer las diferencias en la edicion
 
