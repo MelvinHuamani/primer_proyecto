@@ -10,5 +10,7 @@ git commit se guarda la nueva version
 git log revisamos el historial
 git checkout volver a una version anterior
 git diff para conocer las diferencias en la edicion
-git restore vuelve un paso atras hasta antes del ultimo cambio
+git restore vuelve un paso atras hasta antes del ultimo cambio = git reset --soft
 git reset --hard <nombre del punto de guardado> borra el ultimo cambio
+
+git checkout -b <name > el remake es git swich
