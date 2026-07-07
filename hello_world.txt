@@ -14,3 +14,4 @@ git restore vuelve un paso atras hasta antes del ultimo cambio = git reset --sof
 git reset --hard <nombre del punto de guardado> borra el ultimo cambio
 
 git checkout -b <name > el remake es git swich
+este cambio es de la nueva rama
